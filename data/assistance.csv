@@ -1,0 +1,516 @@
+text,label
+a bit tired,0
+a little busy,0
+about to sleep,0
+agreed,0
+ah,0
+all good,0
+almost done,0
+alright,0
+anything fun,0
+anything new,0
+appreciate it,0
+are you free,0
+as a result of the backup was corrupt the server crashed,0
+as a result of the cache expired the app slowed down,0
+as a result of the certificate expired the report was late,0
+as a result of the database locked the build failed,0
+as a result of the disk failed the build failed,0
+as a result of the disk was full the server crashed,0
+as a result of the key was rotated the login broke,0
+as a result of the link was broken the login broke,0
+as a result of the memory ran out the sync stalled,0
+as a result of the network dropped the page failed to load,0
+as a result of the node went offline the app slowed down,0
+as a result of the pod restarted the page failed to load,0
+as a result of the power went out the job stopped,0
+as a result of the queue overflowed the job stopped,0
+as a result of the token was invalid the report was late,0
+at home,0
+at school,0
+at work,0
+awesome,0
+be right back,0
+beats me,0
+busy now,0
+bye,0
+call me later,0
+can you talk,0
+catch you later,0
+cheers,0
+cool,0
+eating lunch,0
+eek,0
+enjoy,0
+evening,0
+exactly,0
+fair enough,0
+feeling great,0
+feeling happy,0
+feeling lazy,0
+feeling sleepy,0
+for real,0
+forget it,0
+give me a sec,0
+going for a walk,0
+good afternoon,0
+good evening,0
+good job,0
+good luck,0
+good morning,0
+good night,0
+good to see you,0
+goodbye,0
+got a minute,0
+got it,0
+great,0
+greetings,0
+haha,0
+have a good day,0
+have a nice day,0
+have fun,0
+having coffee,0
+hello,0
+hello again,0
+hello friend,0
+hello hello,0
+hello there,0
+hey,0
+hey buddy,0
+hey friend,0
+hey hey,0
+hey there,0
+hey you,0
+hi,0
+hi again,0
+hi buddy,0
+hi friend,0
+hi there,0
+hiya,0
+hmm,0
+hold on,0
+how about you,0
+how are things,0
+how are you,0
+how come,0
+how have you been,0
+how is it going,0
+how's it going,0
+howdy,0
+huh,0
+i am around,0
+i am back,0
+i am bored,0
+i am busy,0
+i am fine,0
+i am free,0
+i am good,0
+i am here,0
+i am hungry,0
+i am in,0
+i am okay,0
+i am out,0
+i am tired,0
+i dunno,0
+i guess,0
+i see,0
+i will wait,0
+in the car,0
+it is fine,0
+it is nothing,0
+it is okay,0
+just a minute,0
+just chilling,0
+just relaxing,0
+just resting,0
+just studying,0
+just working,0
+kind of,0
+later,0
+listening to music,0
+lol,0
+long time no see,0
+makes sense,0
+maybe,0
+me too,0
+meh,0
+morning,0
+my bad,0
+never mind,0
+nice,0
+nice to see you,0
+nice work,0
+no big deal,0
+no idea,0
+no problem,0
+no rush,0
+no way,0
+no worries,0
+nope,0
+not bad,0
+not much,0
+nothing much,0
+oh,0
+oh no,0
+oh really,0
+oh well,0
+okay,0
+on my way,0
+on the bus,0
+one moment,0
+oops,0
+playing games,0
+pretty good,0
+probably,0
+reading a book,0
+same as usual,0
+same here,0
+same old,0
+same to you,0
+see you,0
+see you around,0
+see you soon,0
+since the certificate expired the build failed,0
+since the code had a bug the sync stalled,0
+since the config was wrong the report was late,0
+since the database locked the page failed to load,0
+since the disk failed the page failed to load,0
+since the key was rotated the job stopped,0
+since the link was broken the job stopped,0
+since the memory ran out the login broke,0
+since the network dropped the server crashed,0
+since the pod restarted the server crashed,0
+since the power went out the app slowed down,0
+since the queue overflowed the app slowed down,0
+since the schema changed the report was late,0
+since the service timed out the login broke,0
+since the token was invalid the build failed,0
+sleep well,0
+so so,0
+sort of,0
+sounds good,0
+sounds great,0
+stay safe,0
+sup,0
+sure,0
+take care,0
+take it easy,0
+take your time,0
+talk later,0
+thank you,0
+thanks,0
+thanks a lot,0
+that helps,0
+that is cool,0
+that is wild,0
+that sounds good,0
+that works,0
+that's cool,0
+that's fine,0
+that's funny,0
+that's nice,0
+the app slowed down after the certificate expired,0
+the app slowed down after the token was invalid,0
+the app slowed down as a consequence of the config was wrong,0
+the app slowed down as a consequence of the schema changed,0
+the app slowed down because the key was rotated,0
+the app slowed down because the link was broken,0
+the app slowed down due to the database locked,0
+the app slowed down due to the disk failed,0
+the app slowed down owing to the network dropped,0
+the app slowed down owing to the pod restarted,0
+the backup was corrupt and therefore the app slowed down,0
+the backup was corrupt so the page failed to load,0
+the backup was corrupt which means the build failed,0
+the build failed after the code had a bug,0
+the build failed after the user made a typo,0
+the build failed as a consequence of the cache expired,0
+the build failed as a consequence of the node went offline,0
+the build failed because the config was wrong,0
+the build failed because the schema changed,0
+the build failed due to the memory ran out,0
+the build failed due to the service timed out,0
+the build failed owing to the key was rotated,0
+the build failed owing to the link was broken,0
+the cache expired and therefore the page failed to load,0
+the cache expired so the job stopped,0
+the cache expired which means the login broke,0
+the certificate expired and therefore the sync stalled,0
+the certificate expired which means the server crashed,0
+the code had a bug and therefore the server crashed,0
+the code had a bug so the app slowed down,0
+the code had a bug which means the job stopped,0
+the config was wrong so the server crashed,0
+the config was wrong which means the page failed to load,0
+the database locked and therefore the login broke,0
+the database locked so the report was late,0
+the disk failed and therefore the login broke,0
+the disk failed so the report was late,0
+the disk was full and therefore the app slowed down,0
+the disk was full so the page failed to load,0
+the disk was full which means the build failed,0
+the job stopped after the config was wrong,0
+the job stopped after the schema changed,0
+the job stopped as a consequence of the backup was corrupt,0
+the job stopped as a consequence of the disk was full,0
+the job stopped because the memory ran out,0
+the job stopped because the service timed out,0
+the job stopped due to the certificate expired,0
+the job stopped due to the token was invalid,0
+the job stopped owing to the database locked,0
+the job stopped owing to the disk failed,0
+the key was rotated and therefore the report was late,0
+the key was rotated so the sync stalled,0
+the link was broken and therefore the report was late,0
+the login broke after the backup was corrupt,0
+the login broke after the disk was full,0
+the login broke as a consequence of the network dropped,0
+the login broke as a consequence of the pod restarted,0
+the login broke because the code had a bug,0
+the login broke because the user made a typo,0
+the login broke due to the config was wrong,0
+the login broke due to the schema changed,0
+the login broke owing to the certificate expired,0
+the login broke owing to the token was invalid,0
+the memory ran out which means the app slowed down,0
+the network dropped and therefore the job stopped,0
+the network dropped so the build failed,0
+the network dropped which means the report was late,0
+the node went offline and therefore the page failed to load,0
+the node went offline so the job stopped,0
+the node went offline which means the login broke,0
+the page failed to load after the memory ran out,0
+the page failed to load after the service timed out,0
+the page failed to load as a consequence of the code had a bug,0
+the page failed to load as a consequence of the user made a typo,0
+the page failed to load because the certificate expired,0
+the page failed to load because the token was invalid,0
+the page failed to load due to the key was rotated,0
+the page failed to load due to the link was broken,0
+the page failed to load owing to the power went out,0
+the page failed to load owing to the queue overflowed,0
+the pod restarted and therefore the job stopped,0
+the pod restarted so the build failed,0
+the pod restarted which means the report was late,0
+the power went out and therefore the build failed,0
+the power went out so the login broke,0
+the power went out which means the sync stalled,0
+the queue overflowed and therefore the build failed,0
+the queue overflowed so the login broke,0
+the report was late after the cache expired,0
+the report was late after the node went offline,0
+the report was late as a consequence of the power went out,0
+the report was late as a consequence of the queue overflowed,0
+the report was late because the backup was corrupt,0
+the report was late because the disk was full,0
+the report was late due to the code had a bug,0
+the report was late due to the user made a typo,0
+the report was late owing to the memory ran out,0
+the report was late owing to the service timed out,0
+the schema changed so the server crashed,0
+the schema changed which means the page failed to load,0
+the server crashed after the key was rotated,0
+the server crashed after the link was broken,0
+the server crashed as a consequence of the memory ran out,0
+the server crashed as a consequence of the service timed out,0
+the server crashed because the database locked,0
+the server crashed because the disk failed,0
+the server crashed due to the power went out,0
+the server crashed due to the queue overflowed,0
+the server crashed owing to the cache expired,0
+the server crashed owing to the node went offline,0
+the service timed out which means the app slowed down,0
+the sync stalled after the network dropped,0
+the sync stalled as a consequence of the disk failed,0
+the sync stalled because the cache expired,0
+the sync stalled due to the disk was full,0
+the sync stalled owing to the config was wrong,0
+the token was invalid which means the server crashed,0
+the user made a typo and therefore the server crashed,0
+the user made a typo so the app slowed down,0
+the user made a typo which means the job stopped,0
+totally,0
+ugh,0
+up to you,0
+want to chat,0
+want to hang out,0
+watching tv,0
+well done,0
+what about you,0
+what are you doing,0
+what do you think,0
+what happened,0
+what is up,0
+what you doing,0
+what's going on,0
+what's new,0
+what's that,0
+what's the plan,0
+what's up,0
+whatever,0
+where are you,0
+who is this,0
+why not,0
+wow,0
+yay,0
+yeah,0
+yep,0
+yikes,0
+yo,0
+yo yo,0
+you around,0
+you good,0
+you okay,0
+you there,0
+you too,0
+your call,0
+acknowledge the alert within five minutes,1
+apply the security patch today,1
+approve the change before deployment,1
+avoid deep water without a guard,1
+avoid expired food,1
+avoid touching the live wire,1
+back up your data every night,1
+call an ambulance right now,1
+change the password after the breach,1
+charge the battery before the trip,1
+check the blood pressure hourly,1
+check the expiry date before use,1
+check the pressure before opening the valve,1
+check the tires before driving,1
+close the exposed port today,1
+confirm the address before shipping,1
+confirm the evacuation count,1
+confirm the payment before delivery,1
+delete the leaked data at once,1
+disable the default account,1
+disconnect the power before repair,1
+do not click unknown links,1
+do not deploy on a friday,1
+do not ignore the fire alarm,1
+do not mix bleach and ammonia,1
+do not open the door to strangers,1
+do not reuse old passwords,1
+do not run untrusted code,1
+do not share your password,1
+do not skip the backup,1
+do not store medicine near children,1
+do not tamper with the smoke detector,1
+document the outage after recovery,1
+double check the account number,1
+drink water during the heat wave,1
+enable logging on the critical service,1
+enable two factor login,1
+encrypt the backup before upload,1
+encrypt the laptop disk,1
+escalate the incident to the on call engineer,1
+evacuate the building immediately,1
+fill the tank before the trip,1
+freeze the account immediately,1
+give the patient the correct dose,1
+isolate the faulty machine,1
+keep a copy of the receipts,1
+keep the backup offsite,1
+keep the fire exit clear,1
+keep the first aid kit stocked,1
+keep the logs encrypted,1
+keep the medicine locked away,1
+keep the password secret,1
+label the chemicals clearly,1
+limit the admin access to two people,1
+lock the door before you leave,1
+lock the screen when you step away,1
+log out after each session,1
+monitor the disk space daily,1
+never click the popup ad,1
+never disable the firewall,1
+never drive after drinking,1
+never ignore a chest pain,1
+never leave the stove on,1
+never lend your access card,1
+never post your address publicly,1
+never share your private key,1
+never skip the safety check,1
+notify the security team now,1
+patch the library to the safe version,1
+preserve the evidence before cleanup,1
+read the manual before assembly,1
+record the serial number,1
+refund the customer today,1
+remove the stale accounts,1
+renew the domain before it expires,1
+report the accident within an hour,1
+restart the service during the window,1
+restrict access to the admin panel,1
+review the logs every morning,1
+revoke the leaked token now,1
+rotate the credentials every month,1
+sanitize the query before running it,1
+save your work before closing the app,1
+scan the attachment before opening it,1
+seal the package before shipping,1
+set a strong unique password,1
+shred the failed drives,1
+shred the old documents,1
+shut down the reactor now,1
+sign the incident report,1
+sign the release form first,1
+stop the machine before cleaning,1
+store the vaccines at the right temperature,1
+submit the signed contract before the deadline,1
+test the alarm every week,1
+test the restore before you trust it,1
+the account has been locked,1
+the account shows suspicious activity,1
+the alarm is triggered,1
+the backup is missing,1
+the bridge is closed,1
+the building is on fire,1
+the child has a high fever,1
+the child is missing,1
+the contract expires tomorrow,1
+the credentials were leaked online,1
+the data breach is confirmed,1
+the database is corrupted,1
+the deadline is today,1
+the disk is almost full,1
+the elevator is stuck,1
+the emergency contact is unreachable,1
+the fire exit is blocked,1
+the flight has been cancelled,1
+the front door is unlocked,1
+the funds were sent to the wrong account,1
+the gas leak is real,1
+the invoice is overdue,1
+the medication dose is too high,1
+the medicine is past its expiry,1
+the network is compromised,1
+the password reset is required,1
+the password was exposed in the log,1
+the patient is allergic to penicillin,1
+the patient is in cardiac arrest,1
+the payment failed twice,1
+the payment gateway is down,1
+the production database is being deleted,1
+the road has black ice,1
+the road is closed due to a crash,1
+the security certificate expired,1
+the server is down and users cannot log in,1
+the server room is flooding,1
+the shipment is lost,1
+the smoke alarm battery is dead,1
+the system is under attack,1
+the test results are critical,1
+the virus scan found a threat,1
+the voltage is unsafe,1
+the water supply is contaminated,1
+update the antivirus definitions,1
+use a mask in the lab,1
+validate the input before saving,1
+verify the backup before the migration,1
+verify the identity of the caller,1
+verify the signature before install,1
+wash your hands before surgery,1
+wear a helmet on the site,1
+wear gloves when handling waste,1
+wear your seatbelt while driving,1
